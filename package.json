@@ -1,6 +1,8 @@
 {
-  "name": "app",
+  "name": "photo-map",
   "version": "1.0.0",
+  "description": "Ghim ảnh trong máy lên bản đồ để lưu giữ kỷ niệm.",
+  "license": "MIT",
   "main": "index.ts",
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
